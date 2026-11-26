@@ -36,14 +36,22 @@
             <div class="max-w-4xl mx-auto text-center slide-up">
                 <p class="text-accent font-semibold mb-4 tracking-wide text-sm uppercase">Case Study</p>
                 <h1 class="text-4xl md:text-6xl font-bold text-primary mb-6">Shoply</h1>
-                <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">Modern Laravel E-Commerce Platform</p>
+                <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">Bilingual Fashion E-Commerce for the Egyptian Market</p>
                 
                 <div class="flex flex-wrap justify-center gap-3">
-                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">Laravel</span>
-                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">Filament</span>
-                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">Tailwind CSS</span>
+                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">Laravel 12</span>
+                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">Filament v5</span>
                     <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">MySQL</span>
+                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">Tailwind CSS</span>
+                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">Spatie Media Library</span>
+                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">DomPDF</span>
+                    <span class="px-4 py-2 bg-white border border-borderMain text-gray-700 font-medium rounded-lg">Telegram Bot API</span>
                 </div>
+
+                <a href="https://shoplyeg.com" target="_blank" rel="noopener" class="mt-10 inline-flex items-center justify-center px-8 py-4 bg-primary text-white font-medium rounded-lg hover:bg-primary/90 transition-all hover:-translate-y-0.5 shadow-lg shadow-primary/20">
+                    Visit shoplyeg.com
+                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
             </div>
         </section>
 
@@ -65,17 +73,17 @@
                 <!-- Overview -->
                 <div class="slide-up">
                     <h2 class="text-3xl font-bold text-primary mb-6">Overview</h2>
-                    <p class="text-lg text-gray-600 leading-relaxed">Shoply is a high-performance, comprehensive e-commerce solution tailored for modern retail operations. It combines a robust Laravel backend with an intuitive Filament admin panel, offering advanced inventory management, order processing, and highly optimized SEO infrastructure.</p>
+                    <p class="text-lg text-gray-600 leading-relaxed">Shoply is my own online fashion store: a bilingual (Arabic / English) storefront for the Egyptian market, live at shoplyeg.com. Customers browse by category, pick a size and color, and check out as a guest or with an account. I run the business from a Filament admin panel I built for it: products and variants, orders, coupons, shipping rules, finances and sales reports.</p>
                 </div>
 
                 <div class="grid md:grid-cols-2 gap-12 slide-up">
                     <div>
                         <h2 class="text-2xl font-bold text-primary mb-6">Business Problem</h2>
-                        <p class="text-gray-600 leading-relaxed">The client required a scalable platform that could handle high volumes of concurrent users while seamlessly managing complex product variations, multi-tier discounts, and extensive inventory operations without performance bottlenecks.</p>
+                        <p class="text-gray-600 leading-relaxed">Fashion stock lives at the size-and-color level, not the product level, so overselling and stale inventory are real risks. Running the store myself, I also needed more than an order list: low-stock warnings before items sell out, Arabic invoices for customers, and a clear view of which products actually make a profit.</p>
                     </div>
                     <div>
                         <h2 class="text-2xl font-bold text-primary mb-6">My Role</h2>
-                        <p class="text-gray-600 leading-relaxed">As the Backend Engineer, I was responsible for architecting the entire database schema, developing the REST APIs, setting up the Filament admin panel, and implementing the core business logic for orders and inventory.</p>
+                        <p class="text-gray-600 leading-relaxed">Founder and sole engineer. I designed and built Shoply end to end (database, storefront, checkout, Filament admin, reports and integrations), and I run the store on it every day. The whole build, from first commit to the latest release, took about four weeks.</p>
                     </div>
                 </div>
 
@@ -84,59 +92,75 @@
                     <h2 class="text-3xl font-bold text-primary mb-8">Key Features</h2>
                     <div class="grid sm:grid-cols-2 gap-4">
                         <div class="bg-bgSecondary p-6 rounded-xl border border-borderMain">
-                            <h4 class="font-bold text-primary mb-2">Inventory Management</h4>
-                            <p class="text-sm text-gray-600">Complex product variations, attributes, and stock tracking.</p>
+                            <h4 class="font-bold text-primary mb-2">Variant-Level Inventory</h4>
+                            <p class="text-sm text-gray-600">Every product has size × color variants with their own stock and price. Variants can be bulk-imported from Excel.</p>
                         </div>
                         <div class="bg-bgSecondary p-6 rounded-xl border border-borderMain">
-                            <h4 class="font-bold text-primary mb-2">Advanced Checkout</h4>
-                            <p class="text-sm text-gray-600">Guest checkout, wishlist functionality, and integrated shipping.</p>
+                            <h4 class="font-bold text-primary mb-2">Guest-Friendly Checkout</h4>
+                            <p class="text-sm text-gray-600">Session carts for guests, merged into the account cart on login. Saved addresses, wishlist and order history for registered customers.</p>
                         </div>
                         <div class="bg-bgSecondary p-6 rounded-xl border border-borderMain">
-                            <h4 class="font-bold text-primary mb-2">Marketing Engine</h4>
-                            <p class="text-sm text-gray-600">Coupons, tiered discounts, Google Analytics, and Meta Pixel.</p>
+                            <h4 class="font-bold text-primary mb-2">Coupons &amp; Shipping Rules</h4>
+                            <p class="text-sm text-gray-600">Coupons with minimum order value, minimum quantity, usage limits and expiry dates. Free shipping above a set quantity and countdown timers for offers.</p>
                         </div>
                         <div class="bg-bgSecondary p-6 rounded-xl border border-borderMain">
-                            <h4 class="font-bold text-primary mb-2">Notifications</h4>
-                            <p class="text-sm text-gray-600">Real-time Telegram notifications for new orders and low stock.</p>
+                            <h4 class="font-bold text-primary mb-2">Telegram Alerts</h4>
+                            <p class="text-sm text-gray-600">I get a Telegram message for every new order, and when any variant's stock drops to 5 or less.</p>
+                        </div>
+                        <div class="bg-bgSecondary p-6 rounded-xl border border-borderMain">
+                            <h4 class="font-bold text-primary mb-2">Reports &amp; Finances</h4>
+                            <p class="text-sm text-gray-600">Dashboard charts for daily orders and revenue, profit per product, orders by governorate, and an income and expense ledger with receipt attachments.</p>
+                        </div>
+                        <div class="bg-bgSecondary p-6 rounded-xl border border-borderMain">
+                            <h4 class="font-bold text-primary mb-2">SEO &amp; Tracking</h4>
+                            <p class="text-sm text-gray-600">Sitemap and robots.txt, SEO-friendly product URLs, search suggestions, plus Google Analytics, Meta Pixel and Microsoft Clarity.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Architecture & Challenges -->
                 <div class="slide-up bg-primary text-white p-10 md:p-14 rounded-3xl">
-                    <h2 class="text-3xl font-bold mb-8">Technical Challenges & Solutions</h2>
-                    
+                    <h2 class="text-3xl font-bold mb-8">Technical Challenges &amp; Solutions</h2>
+
                     <div class="space-y-8">
                         <div>
-                            <h3 class="text-xl font-bold text-accent mb-3">Challenge: Query Performance</h3>
-                            <p class="text-gray-300 leading-relaxed">The product catalog with complex filtering (by attributes, price ranges, and categories) caused slow page loads due to massive SQL joins.</p>
+                            <h3 class="text-xl font-bold text-accent mb-3">Challenge: Never Sell the Same Item Twice</h3>
+                            <p class="text-gray-300 leading-relaxed">With stock tracked per size and color, two customers checking out at the same moment could both buy the last piece.</p>
                         </div>
                         <div class="pl-6 border-l-2 border-accent">
                             <h3 class="text-xl font-bold mb-3">Solution</h3>
-                            <p class="text-gray-300 leading-relaxed">Implemented database indexing, query caching with Redis, and optimized Eloquent relationships. Refactored complex filters to use specialized database views, reducing query time by 75%.</p>
+                            <p class="text-gray-300 leading-relaxed">Checkout runs inside a single database transaction. Each variant row is locked with <code class="font-mono text-sm text-sky-300">lockForUpdate()</code> while stock is checked and decremented, so the second buyer waits and sees the real stock. The order, its items, the coupon usage count and the stock change all succeed or fail together.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-accent mb-3">Challenge: Arabic PDF Invoices</h3>
+                            <p class="text-gray-300 leading-relaxed">DomPDF doesn't shape Arabic text, so product names on invoices came out as disconnected, reversed letters.</p>
+                        </div>
+                        <div class="pl-6 border-l-2 border-accent">
+                            <h3 class="text-xl font-bold mb-3">Solution</h3>
+                            <p class="text-gray-300 leading-relaxed">Arabic names go through a small text-shaping step (built on the ar-php library) before rendering. It joins letter forms and fixes the right-to-left order, so customers download clean, readable Arabic invoices.</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Results -->
                 <div class="slide-up text-center border-t border-borderMain pt-20">
-                    <h2 class="text-3xl font-bold text-primary mb-12">The Impact</h2>
+                    <h2 class="text-3xl font-bold text-primary mb-12">At a Glance</h2>
                     <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
                         <div>
-                            <p class="text-4xl font-bold text-accent mb-2">10x</p>
-                            <p class="text-gray-600 text-sm font-medium">Faster API Responses</p>
+                            <p class="text-4xl font-bold text-accent mb-2">~4 wks</p>
+                            <p class="text-gray-600 text-sm font-medium">Of Development, Start to Launch</p>
                         </div>
                         <div>
-                            <p class="text-4xl font-bold text-accent mb-2">99%</p>
-                            <p class="text-gray-600 text-sm font-medium">Lighthouse SEO Score</p>
+                            <p class="text-4xl font-bold text-accent mb-2">Solo</p>
+                            <p class="text-gray-600 text-sm font-medium">Built &amp; Run by Me</p>
                         </div>
                         <div>
-                            <p class="text-4xl font-bold text-accent mb-2">0</p>
-                            <p class="text-gray-600 text-sm font-medium">Downtime</p>
+                            <p class="text-4xl font-bold text-accent mb-2">AR / EN</p>
+                            <p class="text-gray-600 text-sm font-medium">Fully Bilingual Storefront</p>
                         </div>
                         <div>
-                            <p class="text-4xl font-bold text-accent mb-2">10k+</p>
-                            <p class="text-gray-600 text-sm font-medium">Monthly Orders Handled</p>
+                            <p class="text-4xl font-bold text-accent mb-2">11</p>
+                            <p class="text-gray-600 text-sm font-medium">Admin Modules + 2 Reports</p>
                         </div>
                     </div>
                 </div>
