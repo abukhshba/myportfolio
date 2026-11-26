@@ -5,10 +5,10 @@
     <script>document.documentElement.classList.add('js')</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mahmoud Abukhashaba - Backend Engineer (Laravel)</title>
-    <meta name="description" content="Portfolio of Mahmoud Abukhashaba, a Backend Engineer specializing in scalable web applications, ERP systems, and REST APIs.">
+    <meta name="description" content="Mahmoud Abukhashaba, a Laravel backend engineer in Egypt. I build ERPs, ETA e-invoicing integrations, B2B platforms and my own online store.">
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Mahmoud Abukhashaba - Backend Engineer (Laravel)">
-    <meta property="og:description" content="Building scalable web applications, ERP systems, SaaS platforms, REST APIs, and E-Commerce solutions with Laravel.">
+    <meta property="og:description" content="Laravel backend engineer in Egypt. ERPs, ETA e-invoicing, B2B platforms, and my own online store.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://abukhshba.github.io/">
     <meta property="og:image" content="https://abukhshba.github.io/assets/images/logo.png">
@@ -45,9 +45,8 @@
             <nav id="desktop-nav" class="hidden md:flex gap-8 text-sm font-medium">
                 <a href="#about" class="hover:text-accent transition-colors">About</a>
                 <a href="#experience" class="hover:text-accent transition-colors">Experience</a>
-                <a href="#skills" class="hover:text-accent transition-colors">Skills</a>
+                <a href="#skills" class="hover:text-accent transition-colors">Stack</a>
                 <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
-                <a href="#services" class="hover:text-accent transition-colors">Services</a>
                 <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
             </nav>
             <a href="#contact" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">
@@ -67,9 +66,8 @@
         <nav class="flex flex-col items-center gap-6 text-xl font-medium mt-4">
             <a href="#about" class="mobile-link hover:text-accent transition-colors">About</a>
             <a href="#experience" class="mobile-link hover:text-accent transition-colors">Experience</a>
-            <a href="#skills" class="mobile-link hover:text-accent transition-colors">Skills</a>
+            <a href="#skills" class="mobile-link hover:text-accent transition-colors">Stack</a>
             <a href="#projects" class="mobile-link hover:text-accent transition-colors">Projects</a>
-            <a href="#services" class="mobile-link hover:text-accent transition-colors">Services</a>
             <a href="#contact" class="mobile-link hover:text-accent transition-colors">Contact</a>
         </nav>
         
@@ -145,98 +143,79 @@
         </section>
 
         <!-- About Section -->
-        <section id="about" class="py-16 md:py-24 px-6 bg-bgSecondary">
-            <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 md:gap-16 items-center">
-                <div class="slide-up">
-                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-8">Engineering Robust Backend Solutions</h2>
-                    <div class="space-y-6 text-lg text-gray-600 leading-relaxed">
-                        <p>With over 4 years of dedicated experience in backend development, I specialize in crafting high-performance, scalable systems using Laravel and PHP.</p>
-                        <p>My expertise spans across designing complex database schemas, building REST and GraphQL APIs, and developing Multi-Tenant SaaS applications and Enterprise Resource Planning (ERP) systems from the ground up.</p>
-                        <p>I am passionate about Clean Architecture, continuous performance optimization, and ensuring code quality through rigorous code reviews and problem-solving methodologies.</p>
+        <section id="about" class="py-20 md:py-28 px-6 bg-bgSecondary">
+            <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 lg:gap-16">
+                <div class="lg:col-span-7 slide-up">
+                    <p class="font-mono text-xs uppercase tracking-[0.2em] text-accent mb-3">01 / About</p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-8 tracking-tight">Software that businesses run on every day.</h2>
+                    <div class="space-y-5 text-lg text-gray-600 leading-relaxed">
+                        <p>I'm a backend engineer based in Egypt. Most of what I build is the software companies use all day: ERPs, CRMs, property and learning platforms, mostly with Laravel and Filament.</p>
+                        <p>At Codetoon I've worked on products like <a href="projects/buongo-erp.html" class="link-underline text-primary font-medium">Buongo ERP</a>, with accounting, HR, inventory and Egyptian Tax Authority (ETA) e-invoicing, and <a href="projects/alfehris.html" class="link-underline text-primary font-medium">Alfehris</a>, a bilingual directory of verified factories with a keyword-bid ad system.</p>
+                        <p>On the side, I built <a href="projects/shoply.html" class="link-underline text-primary font-medium">Shoply</a>, my own fashion store, alone in about four weeks, and I run the business on it.</p>
                     </div>
                 </div>
-                <div class="slide-up grid grid-cols-2 gap-6">
-                    <div class="bg-white p-8 rounded-2xl border border-borderMain shadow-sm hover:shadow-md transition-shadow">
-                        <h3 class="text-5xl font-bold text-accent mb-2">4+</h3>
-                        <p class="text-gray-600 font-medium">Years Experience</p>
+                <aside class="lg:col-span-5 slide-up">
+                    <div class="bg-white rounded-2xl border border-borderMain p-6 md:p-8">
+                        <p class="font-mono text-xs uppercase tracking-[0.2em] text-gray-500 mb-2">Live in production</p>
+                        <ul>
+                            <li class="flex items-baseline justify-between gap-4 py-3 border-b border-borderMain last:border-0">
+                                <span class="font-semibold text-primary">Buongo ERP</span>
+                                <span class="text-sm text-gray-500 text-right">Cloud ERP for Egyptian SMEs &middot; <a href="https://buongo.com" target="_blank" rel="noopener" class="link-underline text-accent">buongo.com</a></span>
+                            </li>
+                            <li class="flex items-baseline justify-between gap-4 py-3 border-b border-borderMain last:border-0">
+                                <span class="font-semibold text-primary">Alfehris</span>
+                                <span class="text-sm text-gray-500 text-right">Verified factory directory &middot; <a href="https://alfehris.com" target="_blank" rel="noopener" class="link-underline text-accent">alfehris.com</a></span>
+                            </li>
+                            <li class="flex items-baseline justify-between gap-4 py-3 border-b border-borderMain last:border-0">
+                                <span class="font-semibold text-primary">Egypt Best Properties</span>
+                                <span class="text-sm text-gray-500 text-right">Property platform &middot; <a href="https://egyptbestproperties.com" target="_blank" rel="noopener" class="link-underline text-accent">egyptbestproperties.com</a></span>
+                            </li>
+                            <li class="flex items-baseline justify-between gap-4 py-3 border-b border-borderMain last:border-0">
+                                <span class="font-semibold text-primary">Shoply</span>
+                                <span class="text-sm text-gray-500 text-right">My own store, built solo &middot; <a href="https://shoplyeg.com" target="_blank" rel="noopener" class="link-underline text-accent">shoplyeg.com</a></span>
+                            </li>
+                        </ul>
                     </div>
-                    <div class="bg-white p-8 rounded-2xl border border-borderMain shadow-sm hover:shadow-md transition-shadow">
-                        <h3 class="text-5xl font-bold text-accent mb-2">15+</h3>
-                        <p class="text-gray-600 font-medium">Enterprise Projects</p>
-                    </div>
-                    <div class="bg-white p-8 rounded-2xl border border-borderMain shadow-sm col-span-2 hover:shadow-md transition-shadow">
-                        <h3 class="font-bold text-primary mb-6 text-xl">Core Competencies</h3>
-                        <div class="flex flex-wrap gap-3 text-sm font-medium text-gray-700">
-                            <span class="px-4 py-2 bg-bgSecondary border border-borderMain rounded-lg">Clean Architecture</span>
-                            <span class="px-4 py-2 bg-bgSecondary border border-borderMain rounded-lg">REST & GraphQL APIs</span>
-                            <span class="px-4 py-2 bg-bgSecondary border border-borderMain rounded-lg">Database Design</span>
-                            <span class="px-4 py-2 bg-bgSecondary border border-borderMain rounded-lg">Multi-Tenant Systems</span>
-                            <span class="px-4 py-2 bg-bgSecondary border border-borderMain rounded-lg">Performance Optimization</span>
-                            <span class="px-4 py-2 bg-bgSecondary border border-borderMain rounded-lg">SaaS Applications</span>
-                            <span class="px-4 py-2 bg-bgSecondary border border-borderMain rounded-lg">Problem Solving</span>
-                        </div>
-                    </div>
-                </div>
+                    <p class="mt-6 text-sm text-gray-500 leading-relaxed">Plus private systems for clients: CRMs, an HR &amp; payroll platform, sales-rep tracking and several learning platforms.</p>
+                </aside>
             </div>
         </section>
 
         <!-- Experience Section -->
-        <section id="experience" class="py-16 md:py-24 px-6">
-            <div class="max-w-7xl mx-auto">
-                <div class="mb-8 md:mb-16 max-w-2xl slide-up">
-                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Professional Experience</h2>
-                    <p class="text-lg text-gray-600">A track record of building complex enterprise systems and scaling web applications.</p>
+        <section id="experience" class="py-20 md:py-28 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="mb-10 slide-up">
+                    <p class="font-mono text-xs uppercase tracking-[0.2em] text-accent mb-3">02 / Experience</p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary tracking-tight">Where I've worked</h2>
                 </div>
-                
-                <div class="space-y-8 md:space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-borderMain">
-                    
-                    <!-- Codetoon -->
-                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active slide-up">
-                        <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-accent text-white absolute left-0 md:left-1/2 -translate-x-1/2 z-10 shadow">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                <div class="border-b border-borderMain">
+                    <article class="grid md:grid-cols-12 gap-3 md:gap-8 py-8 border-t border-borderMain slide-up">
+                        <p class="md:col-span-3 font-mono text-sm text-gray-500 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-accent"></span>Jun 2023 — Now</p>
+                        <div class="md:col-span-9">
+                            <h3 class="text-xl md:text-2xl font-bold text-primary">Backend Developer <span class="text-gray-400 font-medium">at Codetoon</span></h3>
+                            <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-gray-600 list-none">
+                                <li>ERP, CRM, PMS &amp; LMS development</li>
+                                <li>REST &amp; GraphQL APIs</li>
+                                <li>Database design &amp; query optimization</li>
+                                <li>ETA e-invoicing integration</li>
+                                <li>Filament admin panels</li>
+                                <li>Multi-tenant &amp; SaaS platforms</li>
+                                <li>Code review</li>
+                            </ul>
                         </div>
-                        <div class="w-full pl-16 md:w-1/2 md:pl-0 md:pr-12 md:odd:pl-12 md:odd:pr-0">
-                            <div class="bg-white p-8 rounded-2xl border border-borderMain shadow-sm hover:shadow-md transition-all">
-                                <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
-                                    <h3 class="text-2xl font-bold text-primary">Backend Developer</h3>
-                                    <span class="inline-block px-3 py-1 bg-blue-50 text-accent text-sm font-semibold rounded-full whitespace-nowrap">June 2023 — Present</span>
-                                </div>
-                                <h4 class="text-lg font-medium text-gray-600 mb-6">Codetoon</h4>
-                                <ul class="grid sm:grid-cols-2 gap-y-3 gap-x-4 text-gray-600">
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>ERP, CRM, PMS & LMS Development</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>REST & GraphQL APIs</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Database Design & Query Optimization</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Performance Optimization</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>ETA Integration</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Code Review</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Filament Admin Panels</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Multi Tenant & SaaS Platforms</li>
-                                </ul>
-                            </div>
+                    </article>
+                    <article class="grid md:grid-cols-12 gap-3 md:gap-8 py-8 border-t border-borderMain slide-up">
+                        <p class="md:col-span-3 font-mono text-sm text-gray-500 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-gray-300"></span>Jan 2023 — Jun 2023</p>
+                        <div class="md:col-span-9">
+                            <h3 class="text-xl md:text-2xl font-bold text-primary">Laravel Backend Developer <span class="text-gray-400 font-medium">at Droos Live</span></h3>
+                            <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-gray-600 list-none">
+                                <li>LMS development</li>
+                                <li>REST APIs</li>
+                                <li>Database design</li>
+                                <li>Feature development</li>
+                            </ul>
                         </div>
-                    </div>
-
-                    <!-- Droos Live -->
-                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active slide-up">
-                        <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-gray-300 text-gray-700 absolute left-0 md:left-1/2 -translate-x-1/2 z-10">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                        </div>
-                        <div class="w-full pl-16 md:w-1/2 md:pl-0 md:pr-12 md:odd:pl-12 md:odd:pr-0">
-                            <div class="bg-white p-8 rounded-2xl border border-borderMain shadow-sm hover:shadow-md transition-all">
-                                <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
-                                    <h3 class="text-2xl font-bold text-primary">Laravel Backend Developer</h3>
-                                    <span class="inline-block px-3 py-1 bg-gray-100 text-gray-600 text-sm font-semibold rounded-full whitespace-nowrap">January 2023 — June 2023</span>
-                                </div>
-                                <h4 class="text-lg font-medium text-gray-600 mb-6">Droos Live</h4>
-                                <ul class="grid sm:grid-cols-2 gap-y-3 gap-x-4 text-gray-600">
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-gray-400 mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>LMS Development</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-gray-400 mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>REST APIs</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-gray-400 mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Database Design</li>
-                                    <li class="flex items-start"><svg class="w-5 h-5 text-gray-400 mr-2 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Feature Development</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -248,9 +227,9 @@
 
             <div class="max-w-6xl mx-auto">
                 <div class="mb-12 md:mb-16 text-center max-w-2xl mx-auto slide-up">
-                    <p class="font-mono text-sm text-sky-400 mb-4">// tech stack</p>
-                    <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-4">Technical Arsenal</h2>
-                    <p class="text-lg text-gray-400">The tools and technologies I use to build production-ready software.</p>
+                    <p class="font-mono text-xs uppercase tracking-[0.2em] text-sky-400 mb-3">03 / Stack</p>
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-4">What I work with</h2>
+                    <p class="text-lg text-gray-400">Laravel and PHP every day, plus the tools around them.</p>
                 </div>
 
                 <div class="grid md:grid-cols-2 gap-5">
@@ -353,458 +332,223 @@
         </section>
 
         <!-- Featured Projects Section -->
-        <section id="projects" class="py-16 md:py-24 px-6">
-            <div class="max-w-7xl mx-auto">
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 md:mb-16 gap-6 slide-up">
-                    <div class="max-w-2xl">
-                        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Featured Projects</h2>
-                        <p class="text-lg text-gray-600">A selection of enterprise platforms, SaaS products, and specialized systems I have built.</p>
-                    </div>
+        <section id="projects" class="py-20 md:py-28 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="mb-14 slide-up">
+                    <p class="font-mono text-xs uppercase tracking-[0.2em] text-accent mb-3">04 / Work</p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary tracking-tight mb-3">Things I've built</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl">Products in production, from a cloud ERP to my own store. Each one has a short case study.</p>
                 </div>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-4 md:gap-8">
 
-                    <!-- Alfehris -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-3 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">alfehris.com</span>
+                <div class="space-y-20 md:space-y-28">
+                    <article class="group grid lg:grid-cols-12 gap-8 lg:gap-12 items-center slide-up">
+                        <div class="lg:col-span-7 ">
+                        <a href="projects/alfehris.html" class="block rounded-2xl overflow-hidden border border-borderMain bg-white shadow-sm group-hover:shadow-xl transition-shadow duration-500 ">
+                            <div class="flex items-center gap-1.5 px-3 h-8 bg-gray-100 border-b border-borderMain">
+                                <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                <span class="mx-auto font-mono text-[11px] text-gray-500 truncate">alfehris.com</span>
                             </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">A</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span>Live in production</span></span>
-                                </div>
-                                <img src="assets/images/projects/alfehris.jpg" alt="Alfehris screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
+                            <div class="aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="assets/images/projects/alfehris.jpg" alt="Alfehris homepage" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]">
                             </div>
+                        </a>
                         </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <span class="inline-flex items-center gap-1 px-2.5 py-1 mb-4 self-start bg-blue-50 text-accent text-xs font-semibold rounded-full"><svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>Featured</span>
-                            <h3 class="text-2xl font-bold text-primary mb-2">Alfehris</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Industry &amp; Trade, Verified Across the Middle East</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Bilingual B2B directory of verified factories with Arabic-aware search, a multi-tenant factory panel, and a keyword-bid sponsored search auction billed per click.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">GraphQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Meilisearch</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Multi-Tenant</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/alfehris.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                                <a href="https://alfehris.com" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Visit</a>
+                        <div class="lg:col-span-5">
+                            <p class="text-sm font-medium text-accent mb-2">Industry &amp; Trade, Verified Across the Middle East</p>
+                            <h3 class="text-3xl md:text-4xl font-bold text-primary tracking-tight mb-4">Alfehris</h3>
+                            <p class="text-gray-600 leading-relaxed mb-5">Bilingual B2B directory of verified factories with Arabic-aware search, a multi-tenant factory panel, and a keyword-bid sponsored search auction billed per click.</p>
+                            <div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">GraphQL</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Meilisearch</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Multi-Tenant</span></div>
+                            <div class="flex flex-wrap items-center gap-6 mt-6">
+                                <a href="projects/alfehris.html" class="group/link inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Read case study <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                                <a href="https://alfehris.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-gray-600 hover:text-primary font-medium transition-colors">Visit site <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
                             </div>
                         </div>
                     </article>
-
-                    <!-- Buongo ERP -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-3 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">buongo.com</span>
+                    <article class="group grid lg:grid-cols-12 gap-8 lg:gap-12 items-center slide-up">
+                        <div class="lg:col-span-7 lg:order-2">
+                        <a href="projects/buongo-erp.html" class="block rounded-2xl overflow-hidden border border-borderMain bg-white shadow-sm group-hover:shadow-xl transition-shadow duration-500 ">
+                            <div class="flex items-center gap-1.5 px-3 h-8 bg-gray-100 border-b border-borderMain">
+                                <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                <span class="mx-auto font-mono text-[11px] text-gray-500 truncate">buongo.com</span>
                             </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">BE</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span>Live in production</span></span>
-                                </div>
-                                <img src="assets/images/projects/buongo.jpg" alt="Buongo ERP screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
+                            <div class="aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="assets/images/projects/buongo.jpg" alt="Buongo ERP homepage" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]">
                             </div>
+                        </a>
                         </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <span class="inline-flex items-center gap-1 px-2.5 py-1 mb-4 self-start bg-blue-50 text-accent text-xs font-semibold rounded-full"><svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>Featured</span>
-                            <h3 class="text-2xl font-bold text-primary mb-2">Buongo ERP</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Enterprise Resource Planning System</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Large-scale ERP platform with integrated business modules including Accounting, HR, CRM, Inventory, and Egyptian ETA Integration.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">GraphQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Multi-Tenant</span>
-
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/buongo-erp.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                                <a href="https://buongo.com" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Visit</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Enterprise CRM -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">private &middot; internal system</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">EC</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>Private client system</span></span>
-                                </div>
-                                <img src="assets/images/projects/enterprise-crm.jpg" alt="Enterprise CRM Platform screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">Enterprise CRM Platform</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Customer Relationship Management</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Complete CRM with HR, organization management, attendance, payroll, and marketing campaigns.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">GraphQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/enterprise-crm.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                            </div>
-                        </div>
-                    </article>
-                    
-                    <!-- Egypt Best Properties -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">egyptbestproperties.com</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">EB</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span>Live in production</span></span>
-                                </div>
-                                <img src="assets/images/projects/ebp.jpg" alt="Egypt Best Properties screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">Egypt Best Properties</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Property Management System</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Extensive PMS tracking properties, developers, units, offers, and lead management with admin dashboard.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">PHP</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/ebp.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                                <a href="https://egyptbestproperties.com" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Visit</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Codetoon Website -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">codetoon.net</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">CW</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span>Live in production</span></span>
-                                </div>
-                                <img src="assets/images/projects/codetoon.jpg" alt="Codetoon Website screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">Codetoon Website</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Corporate Website</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Corporate web presence featuring services, portfolio, careers, and an integrated blog.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">HTML</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/codetoon.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                                <a href="https://codetoon.net" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Visit</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- ALMISK -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">almisk.com.sa</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">A</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span>Live in production</span></span>
-                                </div>
-                                <img src="assets/images/projects/almisk.jpg" alt="ALMISK screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">ALMISK</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Corporate Website</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Responsive corporate presence featuring product catalogs, crop solutions, and highly optimized SEO.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">HTML</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/almisk.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                                <a href="https://almisk.com.sa" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Visit</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Shoply -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">shoplyeg.com</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">S</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span>Live in production</span></span>
-                                </div>
-                                <img src="assets/images/projects/shoply.jpg" alt="Shoply screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">Shoply</h3>
-                            <p class="text-sm font-medium text-accent mb-4">My Own E-Commerce Store</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">My own bilingual fashion store, built and run solo: variant-level inventory, oversell-safe checkout, coupons, Telegram alerts and profit reports.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">HTML</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/shoply.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                                <a href="https://shoplyeg.com" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Visit</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- LMS -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">private &middot; internal system</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">LM</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>Private client system</span></span>
-                                </div>
-                                <img src="assets/images/projects/lms.jpg" alt="Learning Management screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">Learning Management</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Educational Platforms</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Developed and contributed to over 4 LMS platforms with APIs, live sessions, quizzes, and certificates.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">REST APIs</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/lms.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                            </div>
-                        </div>
-                    </article>
-
-
-                    <!-- Linez CRM -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">private &middot; internal system</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">LC</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>Private client system</span></span>
-                                </div>
-                                <img src="assets/images/projects/linez-crm.jpg" alt="Linez CRM screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">Linez CRM</h3>
-                            <p class="text-sm font-medium text-accent mb-4">CRM for Interior Design</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Comprehensive CRM handling clients, projects, contracts, quotations, and task management.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">HTML</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/linez-crm.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                            </div>
-                        </div>
-                    </article>
-
-
-                    <!-- Etisal -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">private &middot; internal system</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">E</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>Private client system</span></span>
-                                </div>
-                                <img src="assets/images/projects/etisal.jpg" alt="Etisal screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">Etisal</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Sales Reps Management</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">A dedicated system for managing representatives, customer visits, and performance tracking.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">GraphQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/etisal.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Real Estate Landing Pages -->
-                    <article class="bg-white rounded-2xl border border-borderMain overflow-hidden shadow-sm hover:shadow-xl transition-all group slide-up flex flex-col h-full lg:col-span-2 hover:border-accent/30">
-                        <div class="relative border-b border-borderMain bg-ink">
-                            <div class="flex items-center gap-1.5 px-3 h-7 bg-[#151d2e] border-b border-white/5">
-                                <span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span><span class="w-2 h-2 rounded-full bg-white/20"></span>
-                                <span class="mx-auto font-mono text-[10px] text-gray-400 truncate">private &middot; internal system</span>
-                            </div>
-                            <div class="relative aspect-[16/10] overflow-hidden">
-                                <div class="absolute inset-0 bg-blueprint flex flex-col items-center justify-center gap-3 text-white">
-                                    <span class="w-14 h-14 rounded-2xl border border-white/15 bg-white/5 grid place-items-center font-mono text-lg font-semibold text-sky-300">RE</span>
-                                    <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gray-400"><span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>Private client system</span></span>
-                                </div>
-                                <img src="assets/images/projects/real-estate.jpg" alt="Real Estate Landing Pages screenshot" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                            </div>
-                        </div>
-                        <div class="p-4 md:p-8 flex-1 flex flex-col">
-                            <h3 class="text-2xl font-bold text-primary mb-2">Real Estate Landing Pages</h3>
-                            <p class="text-sm font-medium text-accent mb-4">Lead Generation</p>
-                            <p class="text-gray-600 mb-6 flex-1 text-sm line-clamp-3">Developed over 12 responsive landing pages focused entirely on lead generation and high conversion rates.</p>
-                            <div class="flex flex-wrap gap-2 mb-8">
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">HTML5</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">CSS3</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">JS</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">PHP</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span>
-                                <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <a href="projects/real-estate.html" class="flex-1 text-center py-2.5 bg-white text-primary border border-borderMain text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors">More Details</a>
+                        <div class="lg:col-span-5">
+                            <p class="text-sm font-medium text-accent mb-2">Enterprise Resource Planning System</p>
+                            <h3 class="text-3xl md:text-4xl font-bold text-primary tracking-tight mb-4">Buongo ERP</h3>
+                            <p class="text-gray-600 leading-relaxed mb-5">Large-scale ERP platform with integrated business modules including Accounting, HR, CRM, Inventory, and Egyptian ETA Integration.</p>
+                            <div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">GraphQL</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Multi-Tenant</span></div>
+                            <div class="flex flex-wrap items-center gap-6 mt-6">
+                                <a href="projects/buongo-erp.html" class="group/link inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Read case study <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                                <a href="https://buongo.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-gray-600 hover:text-primary font-medium transition-colors">Visit site <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
                             </div>
                         </div>
                     </article>
                 </div>
-            </div>
-        </section>
 
-        <!-- Services Section -->
-        <section id="services" class="py-16 md:py-24 px-6 bg-primary text-white">
-            <div class="max-w-7xl mx-auto">
-                <div class="mb-8 md:mb-16 text-center max-w-2xl mx-auto slide-up">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Specialized Services</h2>
-                    <p class="text-gray-300 text-lg">Delivering robust, scalable, and high-performance backend solutions for enterprise needs.</p>
+                <div class="grid md:grid-cols-2 gap-x-10 gap-y-16 mt-24 md:mt-32">
+                    <article class="group slide-up">
+                        <a href="projects/ebp.html" class="block rounded-2xl overflow-hidden border border-borderMain bg-white shadow-sm group-hover:shadow-xl transition-shadow duration-500 ">
+                            <div class="flex items-center gap-1.5 px-3 h-8 bg-gray-100 border-b border-borderMain">
+                                <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                <span class="mx-auto font-mono text-[11px] text-gray-500 truncate">egyptbestproperties.com</span>
+                            </div>
+                            <div class="aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="assets/images/projects/ebp.jpg" alt="Egypt Best Properties homepage" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]">
+                            </div>
+                        </a>
+                        <div class="pt-5">
+                            <p class="text-sm font-medium text-accent mb-1">Property Management System</p>
+                            <h3 class="text-2xl font-bold text-primary mb-2"><a href="projects/ebp.html" class="hover:text-accent transition-colors">Egypt Best Properties</a></h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">Extensive PMS tracking properties, developers, units, offers, and lead management with admin dashboard.</p>
+                            <div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">PHP</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span></div>
+                            <div class="flex flex-wrap items-center gap-6 mt-6">
+                                <a href="projects/ebp.html" class="group/link inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Read case study <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                                <a href="https://egyptbestproperties.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-gray-600 hover:text-primary font-medium transition-colors">Visit site <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="group slide-up">
+                        <a href="projects/codetoon.html" class="block rounded-2xl overflow-hidden border border-borderMain bg-white shadow-sm group-hover:shadow-xl transition-shadow duration-500 ">
+                            <div class="flex items-center gap-1.5 px-3 h-8 bg-gray-100 border-b border-borderMain">
+                                <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                <span class="mx-auto font-mono text-[11px] text-gray-500 truncate">codetoon.net</span>
+                            </div>
+                            <div class="aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="assets/images/projects/codetoon.jpg" alt="Codetoon Website homepage" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]">
+                            </div>
+                        </a>
+                        <div class="pt-5">
+                            <p class="text-sm font-medium text-accent mb-1">Corporate Website</p>
+                            <h3 class="text-2xl font-bold text-primary mb-2"><a href="projects/codetoon.html" class="hover:text-accent transition-colors">Codetoon Website</a></h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">Corporate web presence featuring services, portfolio, careers, and an integrated blog.</p>
+                            <div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">HTML</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span></div>
+                            <div class="flex flex-wrap items-center gap-6 mt-6">
+                                <a href="projects/codetoon.html" class="group/link inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Read case study <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                                <a href="https://codetoon.net" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-gray-600 hover:text-primary font-medium transition-colors">Visit site <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="group slide-up">
+                        <a href="projects/almisk.html" class="block rounded-2xl overflow-hidden border border-borderMain bg-white shadow-sm group-hover:shadow-xl transition-shadow duration-500 ">
+                            <div class="flex items-center gap-1.5 px-3 h-8 bg-gray-100 border-b border-borderMain">
+                                <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                <span class="mx-auto font-mono text-[11px] text-gray-500 truncate">almisk.com.sa</span>
+                            </div>
+                            <div class="aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="assets/images/projects/almisk.jpg" alt="ALMISK homepage" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]">
+                            </div>
+                        </a>
+                        <div class="pt-5">
+                            <p class="text-sm font-medium text-accent mb-1">Corporate Website</p>
+                            <h3 class="text-2xl font-bold text-primary mb-2"><a href="projects/almisk.html" class="hover:text-accent transition-colors">ALMISK</a></h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">Responsive corporate presence featuring product catalogs, crop solutions, and highly optimized SEO.</p>
+                            <div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">HTML</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span></div>
+                            <div class="flex flex-wrap items-center gap-6 mt-6">
+                                <a href="projects/almisk.html" class="group/link inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Read case study <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                                <a href="https://almisk.com.sa" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-gray-600 hover:text-primary font-medium transition-colors">Visit site <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="group slide-up">
+                        <a href="projects/shoply.html" class="block rounded-2xl overflow-hidden border border-borderMain bg-white shadow-sm group-hover:shadow-xl transition-shadow duration-500 ">
+                            <div class="flex items-center gap-1.5 px-3 h-8 bg-gray-100 border-b border-borderMain">
+                                <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                <span class="mx-auto font-mono text-[11px] text-gray-500 truncate">shoplyeg.com</span>
+                            </div>
+                            <div class="aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="assets/images/projects/shoply.jpg" alt="Shoply homepage" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]">
+                            </div>
+                        </a>
+                        <div class="pt-5">
+                            <p class="text-sm font-medium text-accent mb-1">My Own E-Commerce Store</p>
+                            <h3 class="text-2xl font-bold text-primary mb-2"><a href="projects/shoply.html" class="hover:text-accent transition-colors">Shoply</a></h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">My own bilingual fashion store, built and run solo: variant-level inventory, oversell-safe checkout, coupons, Telegram alerts and profit reports.</p>
+                            <div class="flex flex-wrap gap-2"><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Laravel</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Filament</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">MySQL</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">HTML</span><span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-md">Tailwind</span></div>
+                            <div class="flex flex-wrap items-center gap-6 mt-6">
+                                <a href="projects/shoply.html" class="group/link inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-colors">Read case study <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                                <a href="https://shoplyeg.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-gray-600 hover:text-primary font-medium transition-colors">Visit site <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
-                
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors slide-up">
-                        <h3 class="text-xl font-bold mb-3">ERP & CRM Systems</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed">Developing tailored, large-scale Enterprise Resource Planning and Customer Relationship Management platforms.</p>
-                    </div>
-                    <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors slide-up" style="transition-delay: 50ms;">
-                        <h3 class="text-xl font-bold mb-3">REST & GraphQL APIs</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed">Designing secure, fast, and documented APIs to power mobile apps, SPAs, and third-party integrations.</p>
-                    </div>
-                    <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors slide-up" style="transition-delay: 100ms;">
-                        <h3 class="text-xl font-bold mb-3">SaaS & Multi-Tenant</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed">Architecting robust multi-tenant applications with isolated databases and optimized resource sharing.</p>
-                    </div>
-                    <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors slide-up">
-                        <h3 class="text-xl font-bold mb-3">E-Commerce & PMS</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed">Building feature-rich property management systems and modern, high-conversion e-commerce platforms.</p>
-                    </div>
-                    <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors slide-up" style="transition-delay: 50ms;">
-                        <h3 class="text-xl font-bold mb-3">Performance & DB Design</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed">Optimizing queries, indexing complex data, and restructuring databases for maximum efficiency.</p>
-                    </div>
-                    <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors slide-up" style="transition-delay: 100ms;">
-                        <h3 class="text-xl font-bold mb-3">Third-party Integrations</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed">Seamlessly integrating with payment gateways, electronic invoicing (ETA), SMS providers, and external APIs.</p>
-                    </div>
+
+                <div class="mt-24 md:mt-32 slide-up">
+                    <h3 class="text-xl font-bold text-primary mb-1">Private client systems</h3>
+                    <p class="text-gray-500 text-sm mb-6">Client work without a public link. Each case study describes what it does.</p>
+                    <ul class="border-b border-borderMain">
+                        <li class="border-t border-borderMain">
+                            <a href="projects/enterprise-crm.html" class="group/link grid md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5 px-3 -mx-3 rounded-lg hover:bg-bgSecondary transition-colors">
+                                <span class="md:col-span-4 font-semibold text-primary text-lg">Enterprise CRM Platform</span>
+                                <span class="md:col-span-6 text-gray-600 text-sm">Complete CRM with HR, organization management, attendance, payroll, and marketing campaigns.</span>
+                                <span class="md:col-span-2 inline-flex md:justify-end items-center gap-1 text-sm font-medium text-accent">Details <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></span>
+                            </a>
+                        </li>
+                        <li class="border-t border-borderMain">
+                            <a href="projects/lms.html" class="group/link grid md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5 px-3 -mx-3 rounded-lg hover:bg-bgSecondary transition-colors">
+                                <span class="md:col-span-4 font-semibold text-primary text-lg">Learning Management</span>
+                                <span class="md:col-span-6 text-gray-600 text-sm">Developed and contributed to over 4 LMS platforms with APIs, live sessions, quizzes, and certificates.</span>
+                                <span class="md:col-span-2 inline-flex md:justify-end items-center gap-1 text-sm font-medium text-accent">Details <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></span>
+                            </a>
+                        </li>
+                        <li class="border-t border-borderMain">
+                            <a href="projects/linez-crm.html" class="group/link grid md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5 px-3 -mx-3 rounded-lg hover:bg-bgSecondary transition-colors">
+                                <span class="md:col-span-4 font-semibold text-primary text-lg">Linez CRM</span>
+                                <span class="md:col-span-6 text-gray-600 text-sm">Comprehensive CRM handling clients, projects, contracts, quotations, and task management.</span>
+                                <span class="md:col-span-2 inline-flex md:justify-end items-center gap-1 text-sm font-medium text-accent">Details <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></span>
+                            </a>
+                        </li>
+                        <li class="border-t border-borderMain">
+                            <a href="projects/etisal.html" class="group/link grid md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5 px-3 -mx-3 rounded-lg hover:bg-bgSecondary transition-colors">
+                                <span class="md:col-span-4 font-semibold text-primary text-lg">Etisal</span>
+                                <span class="md:col-span-6 text-gray-600 text-sm">A dedicated system for managing representatives, customer visits, and performance tracking.</span>
+                                <span class="md:col-span-2 inline-flex md:justify-end items-center gap-1 text-sm font-medium text-accent">Details <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></span>
+                            </a>
+                        </li>
+                        <li class="border-t border-borderMain">
+                            <a href="projects/real-estate.html" class="group/link grid md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5 px-3 -mx-3 rounded-lg hover:bg-bgSecondary transition-colors">
+                                <span class="md:col-span-4 font-semibold text-primary text-lg">Real Estate Landing Pages</span>
+                                <span class="md:col-span-6 text-gray-600 text-sm">Developed over 12 responsive landing pages focused entirely on lead generation and high conversion rates.</span>
+                                <span class="md:col-span-2 inline-flex md:justify-end items-center gap-1 text-sm font-medium text-accent">Details <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></span>
+                            </a>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
 
         <!-- Contact Section -->
-        <section id="contact" class="py-16 md:py-24 px-6 bg-bgSecondary">
-            <div class="max-w-4xl mx-auto bg-white rounded-3xl p-6 md:p-16 border border-borderMain shadow-xl slide-up text-center relative overflow-hidden">
-                <div class="absolute inset-0 bg-[linear-gradient(to_right,#f0f0f0_1px,transparent_1px),linear-gradient(to_bottom,#f0f0f0_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-20"></div>
-                
-                <div class="relative z-10">
-                    <h2 class="text-4xl md:text-5xl font-bold text-primary mb-6">Let's Build Something Great</h2>
-                    <p class="text-xl text-gray-600 mb-8 md:mb-12 max-w-2xl mx-auto">Available for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
-                    
-                    <div class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6">
-                        <a href="mailto:abukhshba77@gmail.com" class="w-full md:w-auto inline-flex justify-center items-center px-4 sm:px-8 py-4 text-sm sm:text-base bg-primary text-white font-medium rounded-xl hover:bg-primary/90 transition-transform hover:-translate-y-1 shadow-lg shadow-primary/20">
-                            <svg class="w-5 h-5 mr-2 sm:mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                            <span>abukhshba77@gmail.com</span>
-                        </a>
-                        <a href="https://wa.me/+201013367402" class="w-full md:w-auto inline-flex justify-center items-center px-4 sm:px-8 py-4 text-sm sm:text-base bg-[#25D366] text-white font-medium rounded-xl hover:bg-[#20bd5a] transition-transform hover:-translate-y-1 shadow-lg shadow-[#25D366]/20">
-                            <svg class="w-5 h-5 mr-3 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                            WhatsApp
-                        </a>
-                    </div>
-                    
-                    <div class="mt-12 flex flex-wrap items-center justify-center gap-4 sm:gap-8 border-t border-borderMain pt-8">
-                        <a href="https://www.linkedin.com/in/mahmoudabukhashaba" target="_blank" rel="noopener" class="text-gray-500 hover:text-accent font-medium transition-colors whitespace-nowrap">LinkedIn</a>
-                        <a href="https://github.com/abukhshba" target="_blank" rel="noopener" class="text-gray-500 hover:text-accent font-medium transition-colors whitespace-nowrap">GitHub</a>
-                        <a href="cv/MahmoudAbukhashaba.pdf" target="_blank" rel="noopener" class="text-gray-500 hover:text-accent font-medium transition-colors whitespace-nowrap">Preview CV</a>
+        <section id="contact" class="py-20 md:py-28 px-6 bg-bgSecondary border-t border-borderMain">
+            <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 items-end slide-up">
+                <div class="lg:col-span-7">
+                    <p class="font-mono text-xs uppercase tracking-[0.2em] text-accent mb-3">05 / Contact</p>
+                    <h2 class="text-4xl md:text-6xl font-bold text-primary tracking-tight mb-6">Let's talk.</h2>
+                    <p class="text-lg text-gray-600 max-w-xl leading-relaxed">I'm open to backend roles and freelance projects. WhatsApp is the fastest way to reach me. Email works too.</p>
+                </div>
+                <div class="lg:col-span-5 flex flex-col gap-3">
+                    <a href="https://wa.me/+201013367402" target="_blank" rel="noopener" class="inline-flex justify-center items-center px-6 py-4 bg-[#25D366] text-white font-medium rounded-xl hover:bg-[#20bd5a] transition-colors">
+                        <svg class="w-5 h-5 mr-3 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        WhatsApp
+                    </a>
+                    <a href="mailto:abukhshba77@gmail.com" class="inline-flex justify-center items-center px-6 py-4 bg-primary text-white font-medium rounded-xl hover:bg-primary/90 transition-colors">abukhshba77@gmail.com</a>
+                    <div class="flex items-center justify-center gap-6 pt-3 text-sm font-medium text-gray-500">
+                        <a href="https://www.linkedin.com/in/mahmoudabukhashaba" target="_blank" rel="noopener" class="link-underline hover:text-primary">LinkedIn</a>
+                        <a href="https://github.com/abukhshba" target="_blank" rel="noopener" class="link-underline hover:text-primary">GitHub</a>
+                        <a href="cv/MahmoudAbukhashaba.pdf" target="_blank" rel="noopener" class="link-underline hover:text-primary">CV (PDF)</a>
                     </div>
                 </div>
             </div>
         </section>
     </main>
-    
+
     <!-- Footer -->
-    <footer class="bg-primary text-white py-12 px-6">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-sm">
-            <div class="flex items-center gap-2 mb-4 md:mb-0">
-                <span class="font-bold text-lg">Mahmoud.</span>
-                <span class="text-gray-400">|</span>
-                <span class="text-gray-400">Backend Engineer</span>
-            </div>
-            <p class="text-gray-400">&copy; 2026 Mahmoud Abukhashaba. Crafted with precision.</p>
+    <footer class="px-6 py-8 border-t border-borderMain">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-2 text-sm text-gray-500">
+            <p>&copy; 2026 Mahmoud Abukhashaba</p>
+            <p>Backend Engineer &middot; Egypt</p>
         </div>
     </footer>
 

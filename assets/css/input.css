@@ -25,6 +25,19 @@
     background-size: 32px 32px;
   }
 
+  /* Links that underline in from the left on hover */
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.3s ease;
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+  }
+
   /* Technical Arsenal */
   .stack-card {
     @apply rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 transition-colors duration-300;
@@ -57,6 +70,8 @@
     @apply px-3 py-1.5 rounded-lg border border-white/10 bg-white/[0.04] text-gray-300;
   }
 }
+
+
 
 @layer utilities {
   /* Only hide content for the reveal animation when JS is running,
